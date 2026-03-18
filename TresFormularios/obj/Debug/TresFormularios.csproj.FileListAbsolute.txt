@@ -1,0 +1,12 @@
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\bin\Debug\TresFormularios.exe.config
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\bin\Debug\TresFormularios.exe
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\bin\Debug\TresFormularios.pdb
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.csproj.AssemblyReference.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.Form1.resources
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.Properties.Resources.resources
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.csproj.GenerateResource.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.csproj.CoreCompileInputs.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.exe
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.pdb
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.Figuras.resources
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\TresFormularios\obj\Debug\TresFormularios.color.resources
